@@ -314,7 +314,7 @@ Readers primarily interested in the 2026 shift should jump to the expanded secti
     </a></li>
 </ul>
 <b>Graph-based Memory Systems</b>
-
+<li><i><b>EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning</b></i>, Hu et al., <a href="https://arxiv.org/abs/2601.02163" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.01-red" alt="arXiv Badge"></a></li>
 <ul>
 <li><i><b>arigraph: learning knowledge graph world models with episodic memory for llm agents</b></i>, Anonymous et al., <a href="https://arxiv.org/abs/2407.04363" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.07-red" alt="arXiv Badge"></a>
     </li>
